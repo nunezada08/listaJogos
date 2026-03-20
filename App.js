@@ -43,6 +43,20 @@ export default function App() {
             </View>
                 </View>
 
+                <View style={styles.inputContainer}>
+                    <TextInput
+                        style={styles.input}
+                        placeholder='Adicionar novos jogos'
+                        value={novoJogo}
+                        onChangeText={setNovoJogo}
+                    />
+                    <TouchableOpacity style={styles.botaoAdicionar} onPress={adicionarJogo}>
+                        <Text style={styles.textoBotaoAdicionar}>+</Text>
+                    </TouchableOpacity>
+
+
+                </View>
+
                 <FlatList
                     data={listaJogos}
                     keyExtractor={(item) => item.id}
@@ -106,5 +120,17 @@ const styles = StyleSheet.create({
     textoVazio: {
         color: '#ffff',
         fontSize: 18
-    }
+    },
+    inputContainer: {
+        flexDirection: 'row',
+        marginTop: 20,
+    },
+    input: {
+        width: 250,
+        backgroundColor: '#FFFFFF',
+        borderRadius: 8,
+        paddingHorizontal: 10,
+        height: 50,
+        fontSize: 16,
+    },
 });
