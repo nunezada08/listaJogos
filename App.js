@@ -133,4 +133,13 @@ const styles = StyleSheet.create({
         height: 50,
         fontSize: 16,
     },
+    botaoAdicionar: {
+        width: 50,
+        height: 50,
+        backgroundColor: '#1030A3',
+        borderRadius: 8,
+        alignItems: 'center',
+        justifyContent: 'center',
+        marginLeft: 10,
+    },
 });
